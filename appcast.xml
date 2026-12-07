@@ -6,6 +6,15 @@
     <description>Tokenomics for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.4</title>
+      <pubDate>Mon, 07 Dec 2026 13:50:51 GMT</pubDate>
+      <sparkle:version>202612071349</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;CI: archive the Mac app with Developer ID, not a new development certificate&lt;/li&gt;&lt;li&gt;iPhone: Models, Projects and History tabs&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/zvrubliauskas/tokenomics-updates/releases/download/v1.4/Tokenomics-1.4.zip" length="3696505" type="application/octet-stream" sparkle:edSignature="QuWDZ380QbCbev2Ei/EySTXUk+bFiVwUO62/raCoGHspKIHV+Kh4N0RIilmGJPxeFog2k1cuxP3fbrQOa3dUDQ==" />
+    </item>
+    <item>
       <title>Version 1.3</title>
       <pubDate>Sun, 06 Dec 2026 18:42:10 GMT</pubDate>
       <sparkle:version>202612061840</sparkle:version>
