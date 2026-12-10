@@ -6,6 +6,15 @@
     <description>Tokenomics for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.7</title>
+      <pubDate>Thu, 10 Dec 2026 01:44:06 GMT</pubDate>
+      <sparkle:version>202612100142</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Xcode Cloud: automatic TestFlight upload on every tag&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/zvrubliauskas/tokenomics-updates/releases/download/v1.7/Tokenomics-1.7.zip" length="3777224" type="application/octet-stream" sparkle:edSignature="MQEUjpgFbHLWqqc5dk7EXp80T8ZJxObbYdjpAQ0BX2Hw48v9XGKK9fIYD3gBT1pmv1CGLgglHgr/w92hMfeZAw==" />
+    </item>
+    <item>
       <title>Version 1.6</title>
       <pubDate>Thu, 10 Dec 2026 01:36:00 GMT</pubDate>
       <sparkle:version>202612100134</sparkle:version>
