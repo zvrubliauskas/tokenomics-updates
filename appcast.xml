@@ -6,6 +6,15 @@
     <description>Tokenomics for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.6</title>
+      <pubDate>Thu, 10 Dec 2026 01:36:00 GMT</pubDate>
+      <sparkle:version>202612100134</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Usage windows + history that survives Claude Code&amp;#x27;s log cleanup&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/zvrubliauskas/tokenomics-updates/releases/download/v1.6/Tokenomics-1.6.zip" length="3777222" type="application/octet-stream" sparkle:edSignature="cdPmcH/FGTpanUBe4Op+jI2jh9t4nJ8ncPKG0mKDgimFy/YRh9iTGzOYlUuuvjHNUbD+KabAtiLhjT98CFNnDQ==" />
+    </item>
+    <item>
       <title>Version 1.5</title>
       <pubDate>Mon, 07 Dec 2026 22:56:08 GMT</pubDate>
       <sparkle:version>202612072254</sparkle:version>
