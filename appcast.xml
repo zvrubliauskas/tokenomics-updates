@@ -6,6 +6,15 @@
     <description>Tokenomics for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.8</title>
+      <pubDate>Fri, 11 Dec 2026 01:54:21 GMT</pubDate>
+      <sparkle:version>202612110152</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;README: record the working Xcode Cloud workflow&lt;/li&gt;&lt;li&gt;Usage window on iPhone, Lock Screen and Live Activity; restore history from iCloud&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/zvrubliauskas/tokenomics-updates/releases/download/v1.8/Tokenomics-1.8.zip" length="3845954" type="application/octet-stream" sparkle:edSignature="9Jd3so3rgJp7NHs2jyrpHPwRHV9tuDFh6Rra8ldEPJZE5lvsYht/PfqGZcT76tQr0J8AigmJhlN3/B/ivteBCg==" />
+    </item>
+    <item>
       <title>Version 1.7</title>
       <pubDate>Thu, 10 Dec 2026 01:44:06 GMT</pubDate>
       <sparkle:version>202612100142</sparkle:version>
